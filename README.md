@@ -18,6 +18,7 @@ Overview of skills:
 
 Portfolio of my projects, labs and relevant coursework. 
 
+- [Microsoft Active Directory and Entra ID Network Administration on Windows Server](https://github.com/SandyLdn/Active-Directory-Windows-Administration/blob/main/README.md)
 - [Computer Network Architecture and Design using Cisco Packet Tracer](https://github.com/SandyLdn/LANconfig/blob/443656a29bdcfc5506689c0630dc199abb034c5d/README.md)
 
 <h2>Collaborations:</h2>
