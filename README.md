@@ -18,17 +18,10 @@ Overview of skills:
 
 Portfolio of my projects, labs and relevant coursework. 
 
-- [Microsoft Active Directory and Entra ID Network Administration on Windows Server](https://github.com/SandyLdn/Active-Directory-Windows-Administration/blob/main/README.md)
 - [Computer Network Architecture and Design using Cisco Packet Tracer](https://github.com/SandyLdn/LANconfig/blob/443656a29bdcfc5506689c0630dc199abb034c5d/README.md)
+- [Python Port Scanner Collaboration Project](https://github.com/SandyLdn/PythonPortScanner)
+- [Microsoft Active Directory and Entra ID Network Administration on Windows Server](https://github.com/SandyLdn/Active-Directory-Windows-Administration/blob/main/README.md)
 
-<h2>Collaborations:</h2>
-
-- Link to [Python Port Scanner](https://github.com/OPS445-Students-Summer2025/OPS445NCC-S25-NCC-Group-7)
-  - Final semester group project demonstrating Python Scripting, Automation and Collaboration skills 
-  - Built a network port scanner that tested whether named ports were open
-  - Enhanced Project Management skills satisfying a provided rubric of requirements
-  - Effective collaboration and communication skills, ensuring aligned understanding, resolving any doubts and queries respectfully and quickly
-  - Grade A
   
 <!---<h2>Target Roles:</h2>
 IT Support Technician
