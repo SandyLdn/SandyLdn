@@ -1,7 +1,7 @@
 ## 👋  Sandra - Networking & Computer Systems Professional Portfolio
 Junior Networking and Computer Systems Technician.<br> 
-👷‍♀️ <br>Hands-on experience focused on hybrid IT Administration, across Windows and Linux environments. Installing, configuring and maintaining both on-premise systems, as well as cloud environments.<br>
-🎓<br>Having graduated in Computer Networking at Seneca Polytechnic, I am currently pursuing a part-time degree in Cloud and Network Engineering.
+👷‍♀️ <br>Hands-on experience focused on hybrid IT Administration, across Windows and Linux environments. Installing, configuring, securing and maintaining both on-premises and cloud systems.<br>
+🎓<br>Having graduated in Computer Networking at Seneca Polytechnic, I am currently pursuing a part-time Bachelor's degree in Cloud and Network Engineering.
 
 <h2> 🛠️ Skills:</h2>
 
@@ -18,9 +18,9 @@ Overview of skills:
 
 Portfolio of my projects, labs and relevant coursework. 
 
-- [Computer Network Architecture and Design using Cisco Packet Tracer](https://github.com/SandyLdn/LANconfig/blob/443656a29bdcfc5506689c0630dc199abb034c5d/README.md)
+- [Computer Network Architecture and Design using Cisco Packet Tracer](https://github.com/SandyLdn/LANconfig)
 - [Python Port Scanner Collaboration Project](https://github.com/SandyLdn/PythonPortScanner)
-- [Microsoft Active Directory and Entra ID Network Administration on Windows Server](https://github.com/SandyLdn/Active-Directory-Windows-Administration/blob/main/README.md)
+- [Microsoft Active Directory and Entra ID Network Administration on Windows Server](https://github.com/SandyLdn/Active-Directory-Windows-Administration)
 
   
 <!---<h2>Target Roles:</h2>
